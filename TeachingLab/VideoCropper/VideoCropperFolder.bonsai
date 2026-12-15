@@ -78,25 +78,28 @@
             <Expression xsi:type="SubscribeSubject">
               <Name>Frames</Name>
             </Expression>
+            <Expression xsi:type="ExternalizedMapping">
+              <Property Name="Regions" />
+            </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="cv:RoiActivity">
                 <cv:Regions>
                   <cv:ArrayOfPoint>
                     <cv:Point>
-                      <cv:X>134</cv:X>
-                      <cv:Y>88</cv:Y>
+                      <cv:X>141</cv:X>
+                      <cv:Y>77</cv:Y>
                     </cv:Point>
                     <cv:Point>
-                      <cv:X>379</cv:X>
-                      <cv:Y>88</cv:Y>
+                      <cv:X>386</cv:X>
+                      <cv:Y>77</cv:Y>
                     </cv:Point>
                     <cv:Point>
-                      <cv:X>379</cv:X>
-                      <cv:Y>488</cv:Y>
+                      <cv:X>386</cv:X>
+                      <cv:Y>477</cv:Y>
                     </cv:Point>
                     <cv:Point>
-                      <cv:X>134</cv:X>
-                      <cv:Y>488</cv:Y>
+                      <cv:X>141</cv:X>
+                      <cv:Y>477</cv:Y>
                     </cv:Point>
                   </cv:ArrayOfPoint>
                   <cv:ArrayOfPoint>
@@ -151,6 +154,60 @@
                     <cv:Point>
                       <cv:X>116</cv:X>
                       <cv:Y>989</cv:Y>
+                    </cv:Point>
+                  </cv:ArrayOfPoint>
+                  <cv:ArrayOfPoint>
+                    <cv:Point>
+                      <cv:X>379</cv:X>
+                      <cv:Y>579</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>619</cv:X>
+                      <cv:Y>579</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>619</cv:X>
+                      <cv:Y>995</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>379</cv:X>
+                      <cv:Y>995</cv:Y>
+                    </cv:Point>
+                  </cv:ArrayOfPoint>
+                  <cv:ArrayOfPoint>
+                    <cv:Point>
+                      <cv:X>638</cv:X>
+                      <cv:Y>576</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>894</cv:X>
+                      <cv:Y>576</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>894</cv:X>
+                      <cv:Y>1004</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>638</cv:X>
+                      <cv:Y>1004</cv:Y>
+                    </cv:Point>
+                  </cv:ArrayOfPoint>
+                  <cv:ArrayOfPoint>
+                    <cv:Point>
+                      <cv:X>104</cv:X>
+                      <cv:Y>1057</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>373</cv:X>
+                      <cv:Y>1057</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>373</cv:X>
+                      <cv:Y>1507</cv:Y>
+                    </cv:Point>
+                    <cv:Point>
+                      <cv:X>104</cv:X>
+                      <cv:Y>1507</cv:Y>
                     </cv:Point>
                   </cv:ArrayOfPoint>
                 </cv:Regions>
@@ -265,6 +322,7 @@
               <Selector />
             </Expression>
             <Expression xsi:type="rx:SelectMany">
+              <Name>SaveVideo</Name>
               <Workflow>
                 <Nodes>
                   <Expression xsi:type="WorkflowInput">
@@ -287,10 +345,10 @@
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:Crop">
                       <cv:RegionOfInterest>
-                        <cv:X>116</cv:X>
-                        <cv:Y>576</cv:Y>
-                        <cv:Width>245</cv:Width>
-                        <cv:Height>414</cv:Height>
+                        <cv:X>104</cv:X>
+                        <cv:Y>1057</cv:Y>
+                        <cv:Width>270</cv:Width>
+                        <cv:Height>451</cv:Height>
                       </cv:RegionOfInterest>
                     </Combinator>
                   </Expression>
@@ -302,7 +360,7 @@
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:VideoWriter">
-                      <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camB2026-12-14T08_53_24\116_576.avi</cv:FileName>
+                      <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camB2026-12-14T08_53_24\104_1057.avi</cv:FileName>
                       <cv:Suffix>None</cv:Suffix>
                       <cv:Buffered>true</cv:Buffered>
                       <cv:Overwrite>true</cv:Overwrite>
@@ -348,7 +406,7 @@
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:SaveImage">
-                      <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camB2026-12-14T08_53_24\654_69.png</cv:FileName>
+                      <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camB2026-12-14T08_53_24\638_576.png</cv:FileName>
                       <cv:Suffix>None</cv:Suffix>
                     </Combinator>
                   </Expression>
@@ -408,26 +466,27 @@
             <Edge From="8" To="10" Label="Source1" />
             <Edge From="9" To="10" Label="Source2" />
             <Edge From="10" To="11" Label="Source1" />
-            <Edge From="12" To="13" Label="Source1" />
-            <Edge From="12" To="19" Label="Source1" />
-            <Edge From="13" To="14" Label="Source1" />
+            <Edge From="12" To="14" Label="Source1" />
+            <Edge From="12" To="20" Label="Source1" />
+            <Edge From="13" To="14" Label="Source2" />
             <Edge From="14" To="15" Label="Source1" />
             <Edge From="15" To="16" Label="Source1" />
-            <Edge From="15" To="17" Label="Source1" />
-            <Edge From="15" To="18" Label="Source1" />
-            <Edge From="16" To="18" Label="Source2" />
-            <Edge From="17" To="18" Label="Source3" />
-            <Edge From="18" To="19" Label="Source2" />
-            <Edge From="19" To="20" Label="Source1" />
+            <Edge From="16" To="17" Label="Source1" />
+            <Edge From="16" To="18" Label="Source1" />
+            <Edge From="16" To="19" Label="Source1" />
+            <Edge From="17" To="19" Label="Source2" />
+            <Edge From="18" To="19" Label="Source3" />
+            <Edge From="19" To="20" Label="Source2" />
             <Edge From="20" To="21" Label="Source1" />
             <Edge From="21" To="22" Label="Source1" />
             <Edge From="22" To="23" Label="Source1" />
-            <Edge From="24" To="28" Label="Source1" />
-            <Edge From="25" To="26" Label="Source1" />
+            <Edge From="23" To="24" Label="Source1" />
+            <Edge From="25" To="29" Label="Source1" />
             <Edge From="26" To="27" Label="Source1" />
-            <Edge From="27" To="28" Label="Source2" />
-            <Edge From="28" To="29" Label="Source1" />
+            <Edge From="27" To="28" Label="Source1" />
+            <Edge From="28" To="29" Label="Source2" />
             <Edge From="29" To="30" Label="Source1" />
+            <Edge From="30" To="31" Label="Source1" />
           </Edges>
         </Workflow>
       </Expression>
