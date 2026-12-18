@@ -44,7 +44,7 @@
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="cv:FileCapture">
-                <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camB2026-12-14T08_53_24.avi</cv:FileName>
+                <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camA2026-12-14T08_53_24.avi</cv:FileName>
                 <cv:PlaybackRate>1000</cv:PlaybackRate>
                 <cv:StartPosition>0</cv:StartPosition>
                 <cv:PositionUnits>Frames</cv:PositionUnits>
@@ -57,7 +57,7 @@
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="rx:Take">
-                <rx:Count>550</rx:Count>
+                <rx:Count>10000</rx:Count>
               </Combinator>
             </Expression>
             <Expression xsi:type="rx:BehaviorSubject">
@@ -312,14 +312,14 @@
               <Combinator xsi:type="rx:Zip" />
             </Expression>
             <Expression xsi:type="Combinator">
-              <Combinator xsi:type="rx:CombineLatest" />
+              <Combinator xsi:type="rx:WithLatestFrom" />
             </Expression>
             <Expression xsi:type="scr:ExpressionTransform">
               <scr:Expression>new(
-  Item1 as Image,
-  Item2.Item1 as Rect,
-  Item2.Item2 as VideoFilename,
-  Item2.Item3 as BackgroundFilename
+  Item2 as Image,
+  Item1.Item1 as Rect,
+  Item1.Item2 as VideoFilename,
+  Item1.Item3 as BackgroundFilename
 )</scr:Expression>
             </Expression>
             <Expression xsi:type="rx:GroupBy">
@@ -415,7 +415,7 @@
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:VideoWriter">
-                      <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camB2026-12-14T08_53_24\camB2026-12-14T08_53_24-104_1057.avi</cv:FileName>
+                      <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camA2026-12-14T08_53_24\camA2026-12-14T08_53_24-104_1057.avi</cv:FileName>
                       <cv:Suffix>None</cv:Suffix>
                       <cv:Buffered>true</cv:Buffered>
                       <cv:Overwrite>true</cv:Overwrite>
@@ -461,7 +461,7 @@
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:SaveImage">
-                      <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camB2026-12-14T08_53_24\camB2026-12-14T08_53_24-638_576.png</cv:FileName>
+                      <cv:FileName>C:\Users\hgmar\Downloads\FlyVideos\camA2026-12-14T08_53_24\camA2026-12-14T08_53_24-104_1057.png</cv:FileName>
                       <cv:Suffix>None</cv:Suffix>
                     </Combinator>
                   </Expression>
@@ -524,7 +524,7 @@
             <Edge From="9" To="10" Label="Source2" />
             <Edge From="10" To="11" Label="Source1" />
             <Edge From="12" To="14" Label="Source1" />
-            <Edge From="12" To="20" Label="Source1" />
+            <Edge From="12" To="20" Label="Source2" />
             <Edge From="13" To="14" Label="Source2" />
             <Edge From="14" To="15" Label="Source1" />
             <Edge From="15" To="16" Label="Source1" />
@@ -533,7 +533,7 @@
             <Edge From="16" To="19" Label="Source1" />
             <Edge From="17" To="19" Label="Source2" />
             <Edge From="18" To="19" Label="Source3" />
-            <Edge From="19" To="20" Label="Source2" />
+            <Edge From="19" To="20" Label="Source1" />
             <Edge From="20" To="21" Label="Source1" />
             <Edge From="21" To="22" Label="Source1" />
             <Edge From="22" To="23" Label="Source1" />
